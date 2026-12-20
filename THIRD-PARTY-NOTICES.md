@@ -9,7 +9,7 @@ code it links are part of the app. That code is by the AuroraOS contributors and
 is licensed GPL-3.0, with some files (including the network code) under GPL-2.0.
 
 - Source: https://github.com/TeamAuroraOS/AuroraOS
-- Licence texts: `LICENSE-GPL-3.0.txt` and `LICENSE-GPL-2.0.txt`, next to this file
+- Licence texts: `LICENSE` (GPL-3.0) and `licenses/GPL-2.0.txt`
 
 ## quirc (ISC), the QR code scanner
 
