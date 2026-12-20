@@ -1,0 +1,25 @@
+name: Tidy license files
+
+on:
+  push:
+
+permissions:
+  contents: write
+
+jobs:
+  tidy:
+    if: ${{ !contains(github.event.head_commit.message, 'Tidy license files') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p licenses
+          git mv LICENSE-GPL-2.0.txt licenses/GPL-2.0.txt
+          git rm -q LICENSE-GPL-3.0.txt
+          sed -i 's#`LICENSE-GPL-3.0.txt` and `LICENSE-GPL-2.0.txt`, next to this file#`LICENSE` (GPL-3.0) and `licenses/GPL-2.0.txt`#' THIRD-PARTY-NOTICES.md
+      - run: |
+          git config user.name "ThatGirlLeyley"
+          git config user.email "331805829+blankedblaze-a11y@users.noreply.github.com"
+          git add -A
+          git commit -m "Tidy license files"
+          git push
