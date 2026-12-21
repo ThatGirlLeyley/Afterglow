@@ -1,6 +1,6 @@
 {
   "version": "0.0.3",
-  "url": "https://github.com/blankedblaze-a11y/Afterglow/releases/download/0.0.3/Afterglow.bin",
+  "url": "https://github.com/ThatGirlLeyley/Afterglow/releases/download/0.0.3/Afterglow.bin",
   "sha256": "5d489d972efe25d72ac8538b30def4fa69ba78abad324665e99bf277c4303a38",
   "notes": "Clearer network errors, download retry + size, @deleted fix"
 }
